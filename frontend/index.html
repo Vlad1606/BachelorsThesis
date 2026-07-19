@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Persona Analysis Dashboard</title>
+    <meta name="description" content="Interactive dashboard for visualizing trader personas, behavioral biases, and clustering results from the Persona Analysis pipeline." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+      <nav id="sidebar"></nav>
+      <main id="content">
+        <div class="loading-screen">
+          <div class="loading-spinner"></div>
+          <p>Loading dashboard…</p>
+        </div>
+      </main>
+    </div>
+    <div id="lightbox" class="lightbox-overlay" style="display:none">
+      <img id="lightbox-img" src="" alt="Expanded plot" />
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

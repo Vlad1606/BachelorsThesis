@@ -1,0 +1,10 @@
+|--- holding_time_vol_adj <= 0.00
+|   |--- holding_asymmetry <= 0.01
+|   |   |--- class: 0
+|   |--- holding_asymmetry >  0.01
+|   |   |--- class: 1
+|--- holding_time_vol_adj >  0.00
+|   |--- holding_asymmetry <= 0.00
+|   |   |--- class: 2
+|   |--- holding_asymmetry >  0.00
+|   |   |--- class: 3

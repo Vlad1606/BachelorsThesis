@@ -1,0 +1,14 @@
+Feature,Importance
+holding_time_vol_adj,0.22913432
+regret_30s,0.18059164
+mae,0.17905694
+mfe,0.1604011
+holding_asymmetry,0.11589704
+entry_quality,0.096228436
+broken_position_count,0.008882996
+regret_60s,0.0070795687
+position_reversal,0.006899996
+position_abs_avg,0.0053992174
+disposition_coef,0.0042017126
+pnl_percentage,0.003621475
+client_deals_count,0.002605491

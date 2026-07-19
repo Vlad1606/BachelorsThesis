@@ -1,0 +1,24 @@
+FEATURE QUALITY AUDIT
+=====================
+
+No low variance features found.
+
+FEATURE IMPORTANCE (from XGBoost):
+- holding_time_vol_adj: 0.581811
+- holding_asymmetry: 0.330684
+- disposition_coef: 0.019028
+- position_reversal: 0.012049
+- position_abs_avg: 0.010632
+- client_deals_count: 0.007112
+- broken_position_count: 0.005439
+- entry_quality: 0.004923
+- pnl_percentage: 0.004576
+- answered_calls_count: 0.004471
+- mfe: 0.004264
+- mae: 0.004230
+- regret_30s: 0.003737
+- incoming_calls_count: 0.003638
+- news_reaction: 0.003408
+- news_vote_accuracy: 0.000000
+
+UNIMPORTANT FEATURES (< 1% impact): client_deals_count, broken_position_count, entry_quality, pnl_percentage, answered_calls_count, mfe, mae, regret_30s, incoming_calls_count, news_reaction, news_vote_accuracy

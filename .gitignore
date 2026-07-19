@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+persona_analysis/.venv/
+
+# IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Data & dumps (large files)
+data/
+*.sql
+
+# Generated output
+persona_analysis/output/
+persona_analysis/output_backup/
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Misc
+*.ipynb_checkpoints
+Summary.md
+
+# Large binary files
+*.zip
+*.pdf
+
+
+*.png
+*.md

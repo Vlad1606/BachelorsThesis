@@ -1,0 +1,17 @@
+Feature,Importance
+holding_time_vol_adj,0.5818114
+holding_asymmetry,0.3306837
+disposition_coef,0.01902778
+position_reversal,0.012049484
+position_abs_avg,0.010631774
+client_deals_count,0.007111529
+broken_position_count,0.0054392647
+entry_quality,0.0049225944
+pnl_percentage,0.0045761983
+answered_calls_count,0.0044706212
+mfe,0.004263752
+mae,0.0042301146
+regret_30s,0.0037365889
+incoming_calls_count,0.0036375572
+news_reaction,0.0034075996
+news_vote_accuracy,0.0

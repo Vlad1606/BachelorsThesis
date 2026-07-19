@@ -1,0 +1,19 @@
+|--- mfe <= 0.00
+|   |--- holding_time_vol_adj <= 0.00
+|   |   |--- class: 0
+|   |--- holding_time_vol_adj >  0.00
+|   |   |--- holding_asymmetry <= 0.03
+|   |   |   |--- class: 1
+|   |   |--- holding_asymmetry >  0.03
+|   |   |   |--- class: 6
+|--- mfe >  0.00
+|   |--- holding_time_vol_adj <= 0.65
+|   |   |--- mae <= 0.00
+|   |   |   |--- class: 3
+|   |   |--- mae >  0.00
+|   |   |   |--- class: 4
+|   |--- holding_time_vol_adj >  0.65
+|   |   |--- entry_quality <= 3.31
+|   |   |   |--- class: 5
+|   |   |--- entry_quality >  3.31
+|   |   |   |--- class: 2
